@@ -1,6 +1,6 @@
 #Graphics Design
 
-##Background & color scheme
+##Background and Color Scheme
 Austin Food For me is a web application about based around the multitude of restaurants in Austin and their wonderful food choices. We use warm color schemes such as light red, orange, and yellow. The reason for this is to stimulate the viewers appetite with common colors associated with tasty food. Since this website is about Austin's restaurants, we use a beautiful Austin skyline as the backdrop and put in some cowgirls and cowboy to add a little Texas flare to it. We added tons of food in the background to show the viewer that there is a large amount of different kinds of food in this adorable city. For the title, we use a curved font and a black line as an outline. This makes the title seem pop out of the backdrop image. 
 
 ##Templates
