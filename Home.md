@@ -5,12 +5,13 @@
 ![](https://github.com/brockuniera/cs373-idb/blob/dev/app/img/austin_eats.png)
 
 ##Members
-* Alex Brockunier
 
-* Tomas Gonzalez
+###Alex Brockunier
 
-* Zachary Sanders
+###Tomas Gonzalez
 
-* Angel Xiao
+###Zachary Sanders
 
-* An-Yi Yu
+###Angel Xiao
+
+###An-Yi Yu
