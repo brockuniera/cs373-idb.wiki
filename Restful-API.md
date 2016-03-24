@@ -69,4 +69,4 @@ An example of this would be:
 
     austinfoodfor.me/location?q={"filters":[{"attr":"zipcode","op":"==","val":78701}]}`)
 
-Which will return all of the locations that have 78701 as their zipcode. 
+Which will return all of the locations that have 78701 as their zip code. 
