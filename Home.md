@@ -3,12 +3,12 @@
 ## URL: [AustinFoodFor.Me](AustinFoodFor.Me)
 
 ##Members
-* ALEX BROCKUNIER
+* Alex Brockunier
 
-* TOMAS GONZALEZ
+* Tomas Gonzalez
 
-* ZACHARY SANDERS
+* Zachary Sanders
 
-* ANGEL XIAO
+* Angel Xiao
 
-* AN-YI YU
+* An-Yi Yu
