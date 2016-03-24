@@ -39,6 +39,7 @@ Senior in CS, this is my last semester here at UT. I've had three internships in
 * Graphics design 
 
 ####Bio
+Junior in CS. I've had an summer internship in National Instrument. I will be a Software Engineering intern in Microsoft in the following summer. I had a cat named hacker. I am a photographer and I love taking photos.
 
 ##An-Yi Yu
 * Website design
