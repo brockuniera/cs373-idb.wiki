@@ -57,7 +57,7 @@ This will return one JSON result based on the unique ID for each entry in the gi
 Each model also has an option for filtering results based on a specific JSON formatted filter query string. 
 * "attr" can be any attribute name associated with the respective model.
 * "op" can be any operation allowed by [Flask-Restless](https://flask-restless.readthedocs.org/en/stable/searchformat.html#operators).
-*"val" is the value which the operator will be used on to filter results of the API call. 
+* "val" is the value which the operator will be used on to filter results of the API call. 
 
     austinfoodfor.me/{model name}?q={filter}
 
