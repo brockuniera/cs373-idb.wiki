@@ -50,7 +50,7 @@ Each model also has an option to return information based on a specified ID of t
 
     austinfoodfor.me/api/{model name}/{id}
 
-This will return one JSON result based on the unique ID for each entry in the given model. 
+This will return one JSON result based on the unique ID of an entry in the given model. 
 
 ##Filtering 
 
