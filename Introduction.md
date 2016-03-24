@@ -4,3 +4,5 @@
 
 # What are the use cases?
 1. Users don't need to go to yelp.com to find restaurant. There are too many stores in yelp.com. Yelp.com is not a restaurant only website but our is. There are too many information (like reviews..etc) on yelp.com and it will use user more time to find a restaurant to eat.
+
+2. Austin traveler can easily find their desired restaurants in Austin quickly by customized searching.
