@@ -1,6 +1,6 @@
 # Models
-![](http://yuml.me/7805eb64)
-Our model has 3 major classes:
+![](http://yuml.me/40f593da)
+Our model has 3 major classes.
 Restaurant - Information about the restaurants include:
 * name: name of this restaurant, String(256)
 * phonenum: phone number of this restaurant, String(20)
