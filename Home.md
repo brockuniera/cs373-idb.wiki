@@ -1,6 +1,6 @@
 ##Team SWEestaurant
 
-## URL <austinfoodfor.me>
+## URL <www.austinfoodfor.me>
 
 ##Members
 * Alex Brockunier
