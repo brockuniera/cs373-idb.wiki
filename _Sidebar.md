@@ -3,7 +3,7 @@
   * [Problem](https://github.com/brockuniera/cs373-idb/wiki/Introduction#problem)
   * [Use Cases](https://github.com/brockuniera/cs373-idb/wiki/Introduction#use-cases)
 3. [Database](https://github.com/brockuniera/cs373-idb/wiki/Database)
-  * [SQLALchemy](https://github.com/brockuniera/cs373-idb/wiki/Database#SQLAlchemy)
+  * [SQLALchemy](https://github.com/brockuniera/cs373-idb/wiki/Database#sqlalchemy)
 4. [Models](https://github.com/brockuniera/cs373-idb/wiki/Models)
 5. [Restful API](https://github.com/brockuniera/cs373-idb/wiki/Restful-API)
   * [Design](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#design)
