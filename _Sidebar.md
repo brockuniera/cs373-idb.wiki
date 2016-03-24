@@ -20,11 +20,12 @@
   * [Background & color scheme](https://github.com/brockuniera/cs373-idb/wiki/Graphics-Design#background-and-color-scheme)
   * [Templates](https://github.com/brockuniera/cs373-idb/wiki/Graphics-Design#templates)
 8. [Tools](https://github.com/brockuniera/cs373-idb/wiki/Tools)
-  * [Front End](https://github.com/brockuniera/cs373-idb/wiki/Tools#frontend)
-  * [Back End](https://github.com/brockuniera/cs373-idb/wiki/Tools#backend)
+  * [Front End](https://github.com/brockuniera/cs373-idb/wiki/Tools#front-end)
+  * [Back End](https://github.com/brockuniera/cs373-idb/wiki/Tools#back-end)
   * [API](https://github.com/brockuniera/cs373-idb/wiki/Tools#api)
   * [Hosting](https://github.com/brockuniera/cs373-idb/wiki/Tools#hosting)
   * [Collaboration](https://github.com/brockuniera/cs373-idb/wiki/Tools#collaboration)
+  * [Data Modeling](https://github.com/brockuniera/cs373-idb/wiki/Tools#data-modeling)
 
   
 
