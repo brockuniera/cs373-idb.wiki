@@ -4,9 +4,10 @@
 
 ![](https://github.com/brockuniera/cs373-idb/blob/dev/app/img/austin_eats.png)
 
-##Members
+#Members
 
 ###Alex Brockunier
+
 
 ###Tomas Gonzalez
 
