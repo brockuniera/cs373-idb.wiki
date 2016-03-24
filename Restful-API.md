@@ -63,10 +63,10 @@ Each model also has an option for filtering results based on a specific JSON for
 
 The filter is formatted as follows:
 
-    {"filters":[{"attr":<model attribute name>,"op":<operation>,"val": <value>}]}
+    {"filters":[{"attr":<model attribute name>,"op":<operation>,"val":<value>}]}
 
 An example of this would be:
 
-    austinfoodfor.me/location?q={"filters":[{"attr":"zipcode","op":"==","val": 78701}]}`)
+    austinfoodfor.me/location?q={"filters":[{"attr":"zipcode","op":"==","val":78701}]}`)
 
 Which will return all of the locations that have 78701 as their zipcode. 
