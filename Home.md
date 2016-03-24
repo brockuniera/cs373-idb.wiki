@@ -8,11 +8,40 @@
 
 ###Alex Brockunier
 
+####Roles
+* Database setup using SQLAlchemy
+* Database design
+* Python and RESTful API support
+
+####Bio
 
 ###Tomas Gonzalez
 
+####Roles
+* Database Design
+* UML Design
+
+####Bio
+
 ###Zachary Sanders
 
+####Roles
+* Team Leader (Phase 1)
+* Setting up hosting environment
+* Deployment
+
+####Bio
+Senior in CS, this is my last semester here at UT. I've had three internships in the past and have accepted a full time Software Engineering position at American Express in Phoenix, AZ. I'm married, I have two cats and I enjoy a good cold adult beverage.
+
 ###Angel Xiao
+* Website design
+* Wiki management
+* Graphics design 
+
+####Bio
 
 ###An-Yi Yu
+* Website design
+* Website templates
+
+####Bio
