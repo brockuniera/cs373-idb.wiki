@@ -14,6 +14,7 @@
 * Python and RESTful API support
 
 ####Bio
+I'm a senior in CS with one more semester to go. I had a web development internship last year and this Summer I'll be interning with Intentional Software, doing some research. In my free time I make music, create video games with my friends, play video games with my friends, read about computer science things, and miss my two cats.
 
 ##Tomas Gonzalez
 
