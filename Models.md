@@ -1,5 +1,5 @@
 # Models
-![](http://yuml.me/40f593da)
+![The Model](http://yuml.me/40f593da)
 
 Our model has 3 major classes.
 
