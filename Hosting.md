@@ -3,12 +3,12 @@
 ## Rackspace Carina
 We are using the Rackspace Carina runtime environment to host our containers. Carina is a portable infrastructure that contains container-native tools with good performance. We spun up a cluster on Rackspace Carina on which to host the various containers we are using for the Python web application. Basically using Rackspace Carina can be described as; add a cluster, receive Docker Swarm. Carina makes use of Docker Swarm for us to deploy our containers to. Docker Swarm is a where the systems are deployed and is a major piece of the clustering technology. 
 
-![](https://github.com/brockuniera/cs373-idb/blob/dev/app/img/carina_cluster.png)
+![](https://github.com/brockuniera/cs373-idb/blob/dev/app/static/img/carina_cluster.png)
 
 ## Docker Tools
 To interface with our containers and manage them as well as the images we are using, we are using the Docker tool set. Docker is a free open platform with a large set of tools for multiple operating systems. It meshes very well with the Carina clusters and infrastructure. Our group has one Windows machine, three Macs and one Linux machine and we were all able to set up the Carina clusters and Docker tools successfully in sync with each other. Docker allows us to build containers, images and networks in order to associate them with our Carina cluster to serve our application to the internet.
 
-![](https://github.com/brockuniera/cs373-idb/blob/dev/app/img/docker_logo.png)
+![](https://github.com/brockuniera/cs373-idb/blob/dev/app/static/img/docker_logo.png)
 
 ### Docker Compose
 Docker Compose is a major tool that we make use of when building our application. Docker Compose allows us to stitch together our various containers (database, load balance/web server, python application) in a way that they work smoothly together. Docker Compose makes use of docker-compose.yml (YAML or Yet another markup language), which are formatted structured files that describe how the application should be built and interleaved together. We use a docker-compose.yml files for setting up our local development environments, and we use docker-compose-prod.yml for setting up our production environment. 
