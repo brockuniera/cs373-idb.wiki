@@ -15,7 +15,6 @@
   * [Design](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#design)
   * [Apiary](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#apiary)
   * [RESTful Listing Calls](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#restful-listing-calls)
-  * [Filtering](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#filtering)
 6. [Hosting](https://github.com/brockuniera/cs373-idb/wiki/Hosting)
   * [Rackspace Carina](https://github.com/brockuniera/cs373-idb/wiki/Hosting#rackspace-carina)
   * [Docker Tools](https://github.com/brockuniera/cs373-idb/wiki/Hosting#docker-tools)
