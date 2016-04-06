@@ -7,7 +7,7 @@ Our API is simple and easy to use, as one would want any API to be. It directly 
 The full documentation of our API can be found [here](http://docs.austinfoodidb.apiary.io/).
 
 ##RESTful Listing Calls
-Each model has a three different listing calls for retrieving information through the API. Each model can be accessed in a similar way.
+Each model has a two different listing calls for retrieving information through the API. Each model can be accessed in a similar way.
 
     austinfoodfor.me/api/{model name}/ 
 
@@ -51,22 +51,3 @@ Each model also has an option to return information based on a specified ID of t
     austinfoodfor.me/api/{model name}/{id}
 
 This will return one JSON result based on the unique ID of an entry in the given model. 
-
-##Filtering 
-
-Each model also has an option for filtering results based on a specific JSON formatted filter query string. 
-* "attr" can be any attribute name associated with the respective model.
-* "op" can be any operation allowed by [Flask-Restless](https://flask-restless.readthedocs.org/en/stable/searchformat.html#operators).
-* "val" is the value which the operator will be used on to filter results of the API call. 
-
-    austinfoodfor.me/{model name}?q={filter}
-
-The filter is formatted as follows:
-
-    {"filters":[{"attr":<model attribute name>,"op":<operation>,"val":<value>}]}
-
-An example of this would be:
-
-    austinfoodfor.me/location?q={"filters":[{"attr":"zipcode","op":"==","val":78701}]}`)
-
-Which will return all of the locations that have 78701 as their zip code. 
