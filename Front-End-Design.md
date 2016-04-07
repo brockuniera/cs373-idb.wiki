@@ -8,4 +8,4 @@
    We used a Bootstrap template to get us started with our HTML. By using the template, we created a static header as well as a navigation bar. There are five navigation items in the navigation bar: services, location, restaurant, category and about. For those sub pages, we are still using the same template styles to keep a consistent look but with different background. The Bootstrap template also helps us with the resizing of the web pages on different devices, which is quite convenient. We use the table elements from the Bootstrap template to make the table looks better.
 
 ##Google Map
-   We added a Google map for each location page. This helps user's visual experience of the website. 
+   We added a Google map for each location page. This map is create by the restaurant's latitude and longitude. This helps user's visual experience of the location website.
