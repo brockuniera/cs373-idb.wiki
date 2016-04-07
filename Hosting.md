@@ -21,3 +21,5 @@ We make use of Docker Hub to pull and use pre-built clean images (such as Cirros
 
 ## Domain 
 We acquired our domain name through Namecheap for free. We were able to reserve the domain, austinfoodfor.me, for ourselves in which to associate our Carina cluster's associated IP address. On Namecheap we added an "A Record" (and removed all the others) that is the IP address of our Carina cluster's webserver, which associates the domain name with our web application. 
+
+## Common Docker workflow
