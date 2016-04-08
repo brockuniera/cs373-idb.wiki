@@ -22,7 +22,7 @@ I'm a senior in CS with one more semester to go. I had a web development interns
 * Database Design
 * UML Design
 * API Design
-* Needs Sleep
+* HTML/CSS Work
 
 ####Bio
 I am currently a senior here at UT graduating May 2016, searching for a potential internship or job over the course of the next year.  Wanting to become self-taught 2D/3D artist/animator, with interest in video games and concept art.  I am unusually proud for having coined the name austinfoodfor.me, and I have a cat.
