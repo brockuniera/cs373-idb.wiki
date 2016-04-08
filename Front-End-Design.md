@@ -1,9 +1,9 @@
 #Front End Design
 
 ##Background and Color Scheme
-   Austin Food For me is a web application about based around the multitude of restaurants in Austin and their wonderful food choices. Our header uses a baby blue with a drop shadow to enhance contrast between the page and itself, while we use a warm maroon for certain text elements and accents for tables and buttons.  The reason for this is to stimulate the viewers appetite with common colors associated with tasty food.  
+   AustinFoodFor.me is a web application about based around the multitude of restaurants in Austin and their wonderful food choices. Our header uses a baby blue with a drop shadow to enhance contrast between the page and itself, while we use a warm maroon for certain text elements and accents for tables and buttons.  The background is also a soft beige, reminiscent of wood.  The reason for this is to stimulate the viewers appetite with common colors associated with tasty food.  
    
-   Since this website is about Austin's restaurants, we use wide shot of Austin's skyline as the backdrop of the splash page.  Placed on top are neatly aligned columns and transparent backgrounds to white text with drop shadow to enhance the contrast of white over the background, and a description placed.  
+   Since this website is about Austin's restaurants, we use wide shot of Austin's skyline as the backdrop of the splash page.  Placed on top are neatly aligned columns and transparent backgrounds to white text with drop shadow to enhance the contrast of white over the background, and a description placed lures the user with the purpose of the app's function, much like an elevator pitch. 
    
    As for the subpages' background, we originally chose a picture that with very soft color and some food element in the corner, however we have since replaced that with a solid color to promote modern web design.   We put our data tables in these subpages and use a contrast color of the background to pop up the data. For the table design, we've used thick outlines and a table header pallete that nicely compliments our navigation bar.
 
