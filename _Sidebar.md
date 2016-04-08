@@ -16,6 +16,8 @@
   * [Apiary](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#apiary)
   * [RESTful Listing Calls](https://github.com/brockuniera/cs373-idb/wiki/Restful-API#restful-listing-calls)
 6. [Data Scraping](https://github.com/brockuniera/cs373-idb/wiki/Data-Scraping)
+  * [Yelp API](https://github.com/brockuniera/cs373-idb/wiki/Data-Scraping#yelp-api)
+  * [Yelp Python API](https://github.com/brockuniera/cs373-idb/wiki/Data-Scraping#yelp-python-api)
 7. [Hosting](https://github.com/brockuniera/cs373-idb/wiki/Hosting)
   * [Rackspace Carina](https://github.com/brockuniera/cs373-idb/wiki/Hosting#rackspace-carina)
   * [Docker Tools](https://github.com/brockuniera/cs373-idb/wiki/Hosting#docker-tools)
