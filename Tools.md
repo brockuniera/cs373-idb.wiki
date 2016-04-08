@@ -7,10 +7,10 @@ The Tools we used to run, design and build our application are listed below.
 * [Google Map](https://developers.google.com/maps/)
 
 ###Back End
-* [Python3](https://www.python.org/download/releases/3.0/) 
 * [Flask](http://flask.pocoo.org/) 
 * [Flask SQLAlchemy Extension](https://pythonhosted.org/Flask-SQLAlchemy/)
 * [MySql](https://www.mysql.com/)
+* [Python3](https://www.python.org/download/releases/3.0/) 
 
 ###API
 * [Apiary](https://apiary.io/)
@@ -21,8 +21,8 @@ The Tools we used to run, design and build our application are listed below.
 * [Rackspace Carina](https://getcarina.com/)
 
 ###Collaboration
-* [Slack](https://slack.com/)
 * [GitHub](https://github.com)
+* [Slack](https://slack.com/)
 
 ###Data Modeling
 * [yUML](http://yuml.me/)
