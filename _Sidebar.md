@@ -22,7 +22,7 @@
   * [Web Application Stack](https://github.com/brockuniera/cs373-idb/wiki/Hosting#web-application-stack)
   * [Docker Hub](https://github.com/brockuniera/cs373-idb/wiki/Hosting#docker-hub)
   * [Domain](https://github.com/brockuniera/cs373-idb/wiki/Hosting#domain)
-  * [Domain](https://github.com/brockuniera/cs373-idb/wiki/Hosting#common-docker-workflow)
+  * [Common Docker Workflow](https://github.com/brockuniera/cs373-idb/wiki/Hosting#common-docker-workflow)
 7. [Front End Design](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design)
   * [Background & color scheme](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#background-and-color-scheme)
   * [Templates](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#templates)
