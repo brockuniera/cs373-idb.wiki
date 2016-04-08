@@ -2,7 +2,9 @@
 
 ##Background and Color Scheme
    Austin Food For me is a web application about based around the multitude of restaurants in Austin and their wonderful food choices. Our header uses a baby blue with a drop shadow to enhance contrast between the page and itself, while we use a warm maroon for certain text elements and accents for tables and buttons.  The reason for this is to stimulate the viewers appetite with common colors associated with tasty food.  
+   
    Since this website is about Austin's restaurants, we use wide shot of Austin's skyline as the backdrop of the splash page.  Placed on top are neatly aligned columns and transparent backgrounds to white text with drop shadow to enhance the contrast of white over the background, and a description placed.  
+   
    As for the subpages' background, we choose a picture that with very soft color and some food element in the corner. We put our data tables in these subpages and use a contrast color of the background to pop up the data. For the table design, we use striped table to make the table nicer and add a table-hover to improve the user experience of the web page.
 
 ##Templates
