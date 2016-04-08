@@ -4,6 +4,7 @@ The Tools we used to run, design and build our application are listed below.
 ###Front End
 * [Bootstrap](http://getbootstrap.com/)
 * [Google Map](https://developers.google.com/maps/)
+* [AngularJS](https://angularjs.org/)
 
 ###Back End
 * [Python3](https://www.python.org/download/releases/3.0/) 
