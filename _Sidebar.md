@@ -29,7 +29,7 @@
 8. [Front End Design](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design)
   * [Background & color scheme](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#background-and-color-scheme)
   * [Templates](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#templates)
-  * [Google Map](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#google-map)
+  * [Interactive Content](https://github.com/brockuniera/cs373-idb/wiki/Front-End-Design#google-map)
 9. [Tools](https://github.com/brockuniera/cs373-idb/wiki/Tools)
   * [Front End](https://github.com/brockuniera/cs373-idb/wiki/Tools#front-end)
   * [Back End](https://github.com/brockuniera/cs373-idb/wiki/Tools#back-end)
