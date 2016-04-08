@@ -14,7 +14,7 @@
 * Python and RESTful API support
 
 ####Bio
-I'm a senior in CS with one more semester to go. I had a web development internship last year and this Summer I'll be interning with Intentional Software, doing some research. In my free time I make music, create video games with my friends, play video games with my friends, read about computer science things, and miss my two cats.
+I'm a senior in CS with one more semester to go. I had a web development internship last year and this Summer I'll be interning with Intentional Software, doing some research. In my free time, I make music, create video games with my friends, play video games with my friends, read about computer science things, and miss my two cats.
 
 ##Tomas Gonzalez
 
@@ -35,7 +35,7 @@ I am currently a senior here at UT graduating May 2016, searching for a potentia
 * Deployment
 
 ####Bio
-Senior in CS, this is my last semester here at UT. I've had three internships in the past and have accepted a full time Software Engineering position at American Express in Phoenix, AZ. I'm married, I have two cats and I enjoy a good cold adult beverage.
+Senior in CS, this is my last semester here at UT. I've had three internships in the past and have accepted a full-time Software Engineering position at American Express in Phoenix, AZ. I'm married, I have two cats and I enjoy a good cold adult beverage.
 
 ##Angel Xiao
 * Website design
@@ -43,11 +43,11 @@ Senior in CS, this is my last semester here at UT. I've had three internships in
 * Graphics design 
 
 ####Bio
-Junior in CS. I've had an summer internship in National Instrument. I will be a Software Engineering intern in Microsoft in the following summer. I have a cat named hacker. I am a photographer and I love taking photos.
+Junior in CS. I've had a summer internship in National Instrument. I will be a Software Engineering intern in Microsoft in the following summer. I have a cat named hacker. I am a photographer and I love taking photos.
 
 ##An-Yi Yu
 * Website design
 * Website templates
 
 ####Bio
-I'm a senior in Computer Science. I was born in Taiwan and moved to the United States when I was 11 years old. I don't have a cat.
+I'm a senior in Computer Science. I was born in Taiwan and moved to the United States when I was 11 years old. I don't have a cat, but I had a hamster when I was little.
