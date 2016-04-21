@@ -44,7 +44,7 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**: 3
 
 
-**Story #7**: As a user I wish to see a dynamic visualization of the data that the website's API queries, whether it be this website or another student's website.  I hope to see some relative comparisons to the amount of entries with certain attributes.
+**Story #7**: As a user I wish to see a dynamic visualization of the data that the website's API queries, whether it be this website or another student's website.
   * **Conditions of Satisfaction**:
     * Implement some sort of graph visualization which pulls numbers from a particular website by its API.
     * Focus test between certain designs like bar graphs or pie charts
