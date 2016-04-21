@@ -38,5 +38,6 @@
   * [Collaboration](https://github.com/brockuniera/cs373-idb/wiki/Tools#collaboration)
   * [Data Modeling](https://github.com/brockuniera/cs373-idb/wiki/Tools#data-modeling)
 10. [User Stories](https://github.com/brockuniera/cs373-idb/wiki/User-Stories)
+11. [Searching](https://github.com/brockuniera/cs373-idb/wiki/Searching)
 
   
