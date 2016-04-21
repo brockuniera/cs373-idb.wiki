@@ -53,10 +53,12 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Conditions of Satisfaction**:   
   * **Estimation**: 
 
+
 **Story #9**: As a user, I want to be able to see related photos of the restaurants that I'm searching for under a category, so I can have a better idea of what food they have.
   * **Conditions of Satisfaction**: 
     * Make a slideshow to show max of five photo on each result page
-  * **Estimation**: 1 hour
+  * **Estimation**: 1
+
 
 **Story #10**: 
   * **Conditions of Satisfaction**:   
