@@ -34,6 +34,8 @@ I am currently a senior here at UT graduating May 2016, searching for a potentia
 * Deployment
 * Setting up hosting environment
 * Team leader (Phase 1)
+* Whoosh integration
+* Search capabilities
 
 ####Bio
 Senior in CS, this is my last semester here at UT. I've had three internships in the past and have accepted a full-time Software Engineering position at American Express in Phoenix, AZ. I'm married, I have two cats and I enjoy a good cold adult beverage.
@@ -42,6 +44,7 @@ Senior in CS, this is my last semester here at UT. I've had three internships in
 * Graphics design 
 * Website design
 * Wiki management
+* Team Leader (Phase 3)
 
 ####Bio
 Junior in CS. I've had a summer internship in National Instrument. I will be a Software Engineering intern in Microsoft in the following summer. I have a cat named hacker. I am a photographer and I love taking photos.
