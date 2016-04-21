@@ -18,8 +18,11 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**:   
 
 
-**Story #3**: 
-  * **Conditions of Satisfaction**:   
+**Story #3**: As a user, I'd like to be able to search for things without worrying about capitalization.
+  * **Conditions of Satisfaction**
+    * The capitalization of any word or character in a query should have no effect on the results.
+    * Queries can match text irrelevant of the text's capitilization.
+    * ie: a query for 'mexican' returns results with 'Mexican'
   * **Estimation**:   
 
 
