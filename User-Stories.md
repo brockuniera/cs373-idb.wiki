@@ -4,8 +4,9 @@
 We created multiple user stories using the agile methodology. Our user stories are based on different objectives we needed to complete for the python web application. To estimate the point/time needed for each story we used the [planITpoker](http://www.planitpoker.com/) website. 
 
 ##Stories
+
 **Story #1**: 
-**Description**:   
+**Description**:
 **Estimation**:   
 
 **Story #2**: 
