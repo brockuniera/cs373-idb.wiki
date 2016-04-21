@@ -5,8 +5,8 @@ We created multiple user stories using the agile methodology. Our user stories a
 
 ##Stories
 
-**Story #1**:  
-**Description**:  
+**Story #1**: Implement searching capability.
+**Description**: Implement a way to index the data in the database so that it can be searchable. All models need to be searchable and return results as well as the context that the results were found.
 **Estimation**:     
 
 **Story #2**:   
