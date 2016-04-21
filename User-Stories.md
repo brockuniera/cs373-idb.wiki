@@ -44,14 +44,18 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**: 3
 
 
-**Story #7**: 
-  * **Conditions of Satisfaction**:   
-  * **Estimation**: 
+**Story #7**: As a user I wish to see a dynamic visualization of the data that the website's API queries, whether it be this website or another student's website.  I hope to see some relative comparisons to the amount of entries with certain attributes.
+  * **Conditions of Satisfaction**:
+    * Implement some sort of graph visualization which pulls numbers from a particular website by its API.
+    * Focus test between certain designs like bar graphs or pie charts
+  * **Estimation**: 3 hours, 3 votes
 
 
-**Story #8**: 
-  * **Conditions of Satisfaction**:   
-  * **Estimation**: 
+**Story #8**: As a user who wishes to clone the repo for their own project, I wish to be able to use any database with the backend, not just one specific to the specifications of AustinFoodFor.Me and its assets.  I would like to not have to overly modify the html besides for styling and image purposes
+  * **Conditions of Satisfaction**:  
+    * Refactor our FLASK and app.py such that it can serve pages by a more modular approach
+    * Remove any in-line styling
+  * **Estimation**: 3 hours, 3 votes
 
 
 **Story #9**: As a user, I want to be able to see related photos of the restaurants that I'm searching for under a category, so I can have a better idea of what food they have.
