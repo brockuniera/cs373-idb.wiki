@@ -34,13 +34,13 @@ We created multiple user stories using the agile methodology. Our user stories a
 
 **Story #5**: As a User I want to be able to sort throughthe information on austinfoodfor.me so that I can find the information I need according my preference. 
   * **Conditions of Satisfaction**:   
-     *Make sure that every table in the page is sortable by traits
+     * Make sure that every table in the page is sortable by traits
   * **Estimation**: 
 
 
 **Story #6**: As a User I want more relative options when I get into the restaurant page.
   * **Conditions of Satisfaction**:   
-     *Implement a clickable relative location table and clickable relative category table in the restaurant page.
+     * Implement a clickable relative location table and clickable relative category table in the restaurant page.
   * **Estimation**: 
 
 
