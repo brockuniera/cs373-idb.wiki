@@ -23,7 +23,7 @@ I'm a senior in CS with one more semester to go. I had a web development interns
 * API design
 * Database design
 * UML design
-* Website design
+* Website design 
 
 ####Bio
 I am currently a senior here at UT graduating May 2016, searching for a potential internship or job over the course of the next year.  Wanting to become self-taught 2D/3D artist/animator, with interest in video games and concept art.  I am unusually proud for having coined the name austinfoodfor.me, and I have a cat.
@@ -52,6 +52,7 @@ Junior in CS. I've had a summer internship in National Instrument. I will be a S
 ##An-Yi Yu
 * Website design
 * Website templates
+* About Page maintenance
 
 ####Bio
 I'm a senior in Computer Science. I was born in Taiwan and moved to the United States when I was 11 years old. I don't have a cat, but I had a hamster when I was little.
