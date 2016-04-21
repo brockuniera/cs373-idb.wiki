@@ -5,11 +5,11 @@ We created multiple user stories using the agile methodology. Our user stories a
 
 ##Stories
 
-**Story #1**: 
-**Description**:
-**Estimation**:   
+**Story #1**:  
+**Description**:  
+**Estimation**:     
 
-**Story #2**: 
+**Story #2**:   
 **Description**:   
 **Estimation**:   
 
@@ -17,30 +17,30 @@ We created multiple user stories using the agile methodology. Our user stories a
 **Description**:   
 **Estimation**:   
 
-**Story #4**: 
-**Description**:   
-**Estimation**:   
+**Story #4**:  
+**Description**:    
+**Estimation**:     
 
-**Story #5**: 
+**Story #5**:  
 **Description**:   
-**Estimation**:   
+**Estimation**:    
 
-**Story #6**: 
-**Description**:   
-**Estimation**:   
+**Story #6**:  
+**Description**:     
+**Estimation**:     
 
-**Story #7**: 
-**Description**:   
-**Estimation**:   
+**Story #7**:   
+**Description**:     
+**Estimation**:     
 
-**Story #8**: 
-**Description**:   
-**Estimation**:   
+**Story #8**:   
+**Description**:     
+**Estimation**:     
 
-**Story #9**: 
-**Description**:   
-**Estimation**:   
+**Story #9**:   
+**Description**:     
+**Estimation**:     
 
-**Story #10**: 
-**Description**:   
-**Estimation**:   
+**Story #10**:   
+**Description**:     
+**Estimation**:     
