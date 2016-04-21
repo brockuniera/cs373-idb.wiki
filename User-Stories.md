@@ -18,7 +18,7 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**:   
 
 
-**Story #3**: As a user, I'd like to be able to search for things without worrying about capitalization.
+**Story #3**: As a user, I'd like to be able to search for things without worrying about capitalization because it's really annoying.
   * **Conditions of Satisfaction**
     * The capitalization of any word or character in a query should have no effect on the results.
     * Queries can match text irrelevant of the text's capitilization.
@@ -26,8 +26,9 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**:   
 
 
-**Story #4**: 
+**Story #4**: As a user, I'd like to see results that match the phrase I wrote above the results that just match on some words because phrases are more important!
   * **Conditions of Satisfaction**:   
+    * Results matching the TERMS of the query ANDed together should appear above results matching query ORed together.
   * **Estimation**: 
 
 
