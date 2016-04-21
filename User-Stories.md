@@ -5,42 +5,45 @@ We created multiple user stories using the agile methodology. Our user stories a
 
 ##Stories
 
-**Story #1**: Implement searching capability     
-**Description**: Implement a way to index the data in the database so that it can be searchable. All models need to be searchable and return results as well as the context that the results were found.  
+**Story #1**: As a user I want the ability to search the information on the austinfoorfor.me website so that I can find specific information.       
+**Conditions of Satisfaction**
+  * Make sure all data from the website is searchable.    
+  * Verify search results show the context in which they were found.
 **Estimation**:     
 
-**Story #2**: Design display for search results   
-**Description**: Design a new web page for displaying the search results in a similar design as the rest of the website.  
+**Story #2**: As a user I want to be able to see the high level information of my search results so that I can choose where to drill down to find more information.      
+**Conditions of Satisfaction**    
+  * After searching, all related results should be displayed in a way that they are clickable to their individual pages.   
 **Estimation**:   
 
-**Story #3**: 
-**Description**:   
+**Story #3**: Implement a search bar  
+**Conditions of Satisfaction**:   
 **Estimation**:   
 
 **Story #4**:  
-**Description**:    
+**Conditions of Satisfaction**:      
 **Estimation**:     
 
 **Story #5**:  
-**Description**:   
+**Conditions of Satisfaction**:     
 **Estimation**:    
 
 **Story #6**:  
-**Description**:     
+**Conditions of Satisfaction**:       
 **Estimation**:     
 
 **Story #7**:   
-**Description**:     
+**Conditions of Satisfaction**:      
 **Estimation**:     
 
 **Story #8**:   
-**Description**:     
+**Conditions of Satisfaction**:       
 **Estimation**:     
 
 **Story #9**:   
-**Description**:     
+**Conditions of Satisfaction**:      
 **Estimation**:     
 
 **Story #10**:   
-**Description**:     
+**Conditions of Satisfaction**:       
 **Estimation**:     
