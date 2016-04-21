@@ -37,5 +37,6 @@
   * [Hosting](https://github.com/brockuniera/cs373-idb/wiki/Tools#hosting)
   * [Collaboration](https://github.com/brockuniera/cs373-idb/wiki/Tools#collaboration)
   * [Data Modeling](https://github.com/brockuniera/cs373-idb/wiki/Tools#data-modeling)
+10. [Home](https://github.com/brockuniera/cs373-idb/wiki/User-Stories)
 
   
