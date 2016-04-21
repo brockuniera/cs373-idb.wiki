@@ -60,6 +60,6 @@ We created multiple user stories using the agile methodology. Our user stories a
   * **Estimation**: 1
 
 
-**Story #10**: 
+**Story #10**:  
   * **Conditions of Satisfaction**:   
   * **Estimation**: 
