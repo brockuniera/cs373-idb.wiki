@@ -6,10 +6,10 @@ We created multiple user stories using the agile methodology. Our user stories a
 ##Stories
 
 **Story #1**: As a user I want the ability to search the information on the austinfoorfor.me website so that I can find specific information.       
-**Conditions of Satisfaction**
-  * Make sure all data from the website is searchable.    
-  * Verify search results show the context in which they were found.  
-**Estimation**:     
+  * **Conditions of Satisfaction**
+    * Make sure all data from the website is searchable.    
+    * Verify search results show the context in which they were found.  
+ * **Estimation**:     
 
 **Story #2**: As a user I want to be able to see the high level information of my search results so that I can choose where to drill down to find more information.      
 **Conditions of Satisfaction**    
