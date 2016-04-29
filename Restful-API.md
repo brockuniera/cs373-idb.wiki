@@ -9,7 +9,7 @@ The full documentation of our API can be found [here](http://docs.austinfoodidb.
 ##RESTful Listing Calls
 Each model has a two different listing calls for retrieving information through the API. Each model can be accessed in a similar way.
 
-    austinfoodfor.me/api/{model name}/ 
+    austinfoodfor.me/api/{model name}
 
 Where model name is either restaurant, location, or category. If nothing is provided to the API call after model name, the results will list all of the respective model's information.
 For example:
